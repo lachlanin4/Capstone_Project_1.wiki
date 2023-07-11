@@ -1,6 +1,6 @@
 Notes Regarding The Requirements 
 
-This is as per [Capston Project 1 pdf file](Capstone%20Project%201.pdf) and [Capston Project 1 md file](Capstone-Requirements-in-markdown-format.md)
+This is as per [Capston Project 1 pdf file](Capstone%20Project%201.pdf) and [Capston Project 1 md file](Capstone-Requirements-in-markdown-format)
 
 "1. Questions and Answers: Prepare a collection of questions and their corresponding answers. Each question should have multiple choices, with only one correct answer."
 
